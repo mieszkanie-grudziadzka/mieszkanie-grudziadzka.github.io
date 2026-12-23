@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-90 -90 1280 1010" width="1280" height="1010" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>Rzut mieszkania (poglądowy)</title>
+  <!-- Jednostki: centymetry. Rzut poglądowy na podstawie szkicu, wymiary przybliżone. -->
+  <rect x="-90" y="-90" width="1280" height="1010" fill="#FFFFFF"/>
+
+  <!-- Ściany: obrys zewnętrzny, na który nakładane są podłogi pomieszczeń -->
+  <polygon fill="#3A342D" points="-40,-30 268,-30 268,62 1140,62 1140,624 682,624 682,528 492,528 492,836 -40,836"/>
+
+  <g stroke="none">
+    <!-- Kuchnia -->
+    <rect x="0" y="0" width="228" height="360" fill="#F5E8DF"/>
+    <!-- Salon -->
+    <rect x="-10" y="385" width="480" height="420" fill="#F3EBDF"/>
+    <!-- Pokój 1 -->
+    <rect x="652" y="90" width="458" height="269" fill="#F3EBDF"/>
+    <!-- Pokój 2 (z wnęką w lewym dolnym rogu) -->
+    <polygon fill="#F3EBDF" points="652,370 1110,370 1110,600 704,600 704,449 652,449"/>
+    <!-- WC -->
+    <polygon fill="#E2ECEE" points="270,95 368,95 368,236 397,236 397,265 240,265 240,197 270,197"/>
+    <!-- Łazienka -->
+    <polygon fill="#E2ECEE" points="408,95 609,95 609,190 642,190 642,265 408,265"/>
+    <!-- Przedpokój -->
+    <polygon fill="#ECE7DF" points="240,276 640,276 640,505 507,505 507,355 337,355 337,363 240,363"/>
+
+    <!-- Przejścia (drzwi) -->
+    <rect x="227" y="276" width="14" height="87" fill="#ECE7DF"/>   <!-- kuchnia -->
+    <rect x="309" y="264" width="75" height="13" fill="#ECE7DF"/>   <!-- WC -->
+    <rect x="485" y="264" width="83" height="13" fill="#ECE7DF"/>   <!-- łazienka -->
+    <rect x="337" y="354" width="77" height="32" fill="#ECE7DF"/>   <!-- salon -->
+    <rect x="639" y="276" width="14" height="83" fill="#ECE7DF"/>   <!-- pokój 1 -->
+    <rect x="639" y="372" width="14" height="77" fill="#ECE7DF"/>   <!-- pokój 2 -->
+    <rect x="530" y="504" width="90" height="25" fill="#ECE7DF"/>   <!-- wejście -->
+  </g>
+
+  <!-- Linie progów -->
+  <g stroke="#B9B0A3" stroke-width="2">
+    <line x1="234" y1="276" x2="234" y2="363"/>
+    <line x1="309" y1="270" x2="384" y2="270"/>
+    <line x1="485" y1="270" x2="568" y2="270"/>
+    <line x1="337" y1="370" x2="414" y2="370"/>
+    <line x1="646" y1="276" x2="646" y2="359"/>
+    <line x1="646" y1="372" x2="646" y2="449"/>
+  </g>
+
+  <!-- Wejście -->
+  <g fill="#9E4E27">
+    <path d="M575 540 l-22 30 h14 v22 h16 v-22 h14 z"/>
+    <text x="575" y="625" font-size="24" font-weight="600" text-anchor="middle">wejście</text>
+  </g>
+
+  <!-- Opisy pomieszczeń -->
+  <g fill="#1E1B17" text-anchor="middle">
+    <text x="114" y="150" font-size="30" font-weight="600">Kuchnia</text>
+    <text x="114" y="186" font-size="24" font-weight="600">ok. 8,2 m²</text>
+    <text x="114" y="216" font-size="22" fill="#675F55">2,28 × 3,60 m</text>
+
+    <text x="230" y="565" font-size="38" font-weight="600">Salon</text>
+    <text x="230" y="605" font-size="28" font-weight="600">ok. 20,2 m²</text>
+    <text x="230" y="640" font-size="24" fill="#675F55">4,80 × 4,20 m</text>
+
+    <text x="881" y="195" font-size="34" font-weight="600">Sypialnia</text>
+    <text x="881" y="233" font-size="26" font-weight="600">ok. 12,3 m²</text>
+    <text x="881" y="266" font-size="24" fill="#675F55">4,58 × 2,69 m</text>
+
+    <text x="900" y="455" font-size="34" font-weight="600">Sypialnia</text>
+    <text x="900" y="493" font-size="26" font-weight="600">ok. 10,5 m²</text>
+    <text x="900" y="526" font-size="24" fill="#675F55">4,58 × 2,30 m</text>
+
+    <text x="319" y="190" font-size="26" font-weight="600">WC</text>
+
+    <text x="512" y="150" font-size="26" font-weight="600">Łazienka</text>
+    <text x="512" y="182" font-size="22" font-weight="600">ok. 3,4 m²</text>
+    <text x="512" y="210" font-size="20" fill="#675F55">2,01 × 1,69 m</text>
+
+    <text x="440" y="325" font-size="24" font-weight="600">Przedpokój</text>
+  </g>
+
+  <!-- Skala i adnotacja -->
+  <g fill="#675F55" font-size="20">
+    <path d="M560 760 v12 h100 v-12 M610 766 v6" fill="none" stroke="#675F55" stroke-width="2.5"/>
+    <text x="560" y="800">0</text>
+    <text x="660" y="800" text-anchor="middle">1 m</text>
+    <text x="-40" y="885">Rzut poglądowy, wymiary i metraże przybliżone</text>
+  </g>
+
+  <!-- Róża wiatrów: północ obrócona o 75° względem góry rysunku (elewacja salonu i kuchni ok. 195°, SSW) -->
+  <g transform="translate(1000 790)">
+    <circle r="62" fill="none" stroke="#D8D0C4" stroke-width="2"/>
+    <g transform="rotate(75)">
+      <path d="M0 -70 L13 0 L-13 0 Z" fill="#9E4E27"/>
+      <path d="M0 70 L13 0 L-13 0 Z" fill="#B9B0A3"/>
+      <path d="M-50 0 H50" stroke="#B9B0A3" stroke-width="2"/>
+      <circle r="5" fill="#FFFFFF" stroke="#675F55" stroke-width="2"/>
+    </g>
+    <g font-size="24" font-weight="600" text-anchor="middle" fill="#675F55">
+      <text x="94" y="-17" fill="#9E4E27" font-size="28">N</text>
+      <text x="25" y="100">E</text>
+      <text x="-94" y="33">S</text>
+      <text x="-25" y="-84">W</text>
+    </g>
+  </g>
+</svg>
